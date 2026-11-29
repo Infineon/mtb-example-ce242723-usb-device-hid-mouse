@@ -1,4 +1,4 @@
-﻿# emUSB Device: HID mouse application
+# emUSB Device: HID mouse application
 
 This example shows how to use Segger's emUSB-Device middleware to set up the USB block in an Infineon MCU for the Human Interface Device (HID) class. Once configured for HID, the Infineon MCU device gets enumerated as a 3-button mouse. Currently this example is supported on PSOC™ Control C3M6 MCUs.
 
@@ -6,7 +6,7 @@ This code example demonstrates how to set up a USB HID descriptor to implement a
 
 [View this README on GitHub.](https://github.com/Infineon/mtb-example-ce242723-usb-device-hid-mouse)
 
-[Provide feedback on this code example.](https://yourvoice.infineon.com/jfe/form/SV_1NTns53sK2yiljn?Q_EED=eyJVbmlxdWUgRG9jIElkIjoiQ0UyNDI3MjMiLCJTcGVjIE51bWJlciI6IjAwMi00MjcyMyIsIkRvYyBUaXRsZSI6ImVtVVNCIERldmljZTogSElEIG1vdXNlIGFwcGxpY2F0aW9uIiwicmlkIjoiZGF2aWQuenVvQGluZmluZW9uLmNvbSIsIkRvYyB2ZXJzaW9uIjoiMS4wLjAiLCJEb2MgTGFuZ3VhZ2UiOiJFbmdsaXNoIiwiRG9jIERpdmlzaW9uIjoiTUNEIiwiRG9jIEJVIjoiSUNXIiwiRG9jIEZhbWlseSI6IlBTT0MifQ==)
+[Provide feedback on this code example.](https://yourvoice.infineon.com/jfe/form/SV_1NTns53sK2yiljn?Q_EED=eyJVbmlxdWUgRG9jIElkIjoiQ0UyNDI3MjMiLCJTcGVjIE51bWJlciI6IjAwMi00MjcyMyIsIkRvYyBUaXRsZSI6ImVtVVNCIERldmljZTogSElEIG1vdXNlIGFwcGxpY2F0aW9uIiwicmlkIjoiZGF2aWQuenVvQGluZmluZW9uLmNvbSIsIkRvYyB2ZXJzaW9uIjoiMS4wLjEiLCJEb2MgTGFuZ3VhZ2UiOiJFbmdsaXNoIiwiRG9jIERpdmlzaW9uIjoiTUNEIiwiRG9jIEJVIjoiSUNXIiwiRG9jIEZhbWlseSI6IlBTT0MifQ==)
 
 ## Requirements
 
@@ -22,6 +22,8 @@ This code example demonstrates how to set up a USB HID descriptor to implement a
 - GNU Arm&reg; Embedded Compiler v14.2.1 (`GCC_ARM`) – Default value of `TOOLCHAIN`
 - Arm&reg; Compiler v6.22 (`ARM`)
 - IAR C/C++ Compiler v9.50.2 (`IAR`)
+
+**Note:** For the IAR C/C++ Compiler and the Arm&reg; Cortex&reg;-M33 CPU, only the `softfp` and `hardfp` floating-point ABI variants are supported; `softfloat` is not supported. Use the `VFP_SELECT` make variable in the *Makefile* to select between `softfp` and `hardfp`.
 
 
 ## Supported kits (make variable 'TARGET')
@@ -283,6 +285,7 @@ Document title: *CE242723* - *emUSB Device: HID mouse application*
  Version | Description of change
  ------- | ---------------------
  1.0.0   | New code example
+ 1.0.1   | Documentation update
 
 <br>
 
